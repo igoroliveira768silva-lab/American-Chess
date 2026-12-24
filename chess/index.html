@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Chess</title>
+</head>
+<body>
+    <div id="sala_derrota">
+    </div>
+    <div id="game" style="display: none;">
+        <div id="blank-zone" style="background-color: beige; text-align: center;">
+            <h2 id="blank-player">Blank</h2>
+            <p id="time-blank">10</p>
+        </div>
+        <div id="black-zone" style="background-color: rgb(0, 0, 0); text-align: center;">
+            <h2 id="black-player" style="color: white;">Black</h2>
+            <p id="time-black" style="color: white;">10</p>
+        </div>
+        <div id="canva-room" style="text-align: center;"></div>
+    </div>
+    <div id="confg" style="text-align: center;">
+        <button id="init-game">play</button>
+    </div>
+    <script src="main.js" type="module"></script>
+    <script>
+        let sala_game = document.getElementById("game");
+        let sala_config = document.getElementById("confg");
+        let bt_play = document.getElementById("init-game");
+        let sala_derrota = document.getElementById("sala_derrota");
+        let bt_reiniciar =document.getElementById("bt_reiniciar");
+        bt_play.addEventListener("click",()=>{
+            sala_game.style.display = "block";
+            sala_config.style.display = "none";
+        });
+        
+    </script>
+</body>
+</html>
